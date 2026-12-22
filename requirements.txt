@@ -57,3 +57,10 @@ pytesseract
 tabulate
 docling
 llama-cloud==2.18.0
+pydantic[email]
+pydantic-extra-types
+pycountry
+phonenumbers
+semver
+python-ulid
+fastapi==0.168.4
