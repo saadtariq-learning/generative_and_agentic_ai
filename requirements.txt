@@ -64,3 +64,4 @@ phonenumbers
 semver
 python-ulid
 fastapi==0.168.4
+langmem==0.0.30
